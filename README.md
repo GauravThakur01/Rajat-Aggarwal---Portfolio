@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rajat Aggarwal - Portfolio Website
 
-## Getting Started
+A modern, visually stunning portfolio website for Rajat Aggarwal, positioned as a Supply Chain Data Scientist and Machine Learning Engineer.
 
-First, run the development server:
+## 🌟 Features
 
+- **Modern Design**: Premium, high-contrast design with deep navy theme and soft gradient accents
+- **Glassmorphism UI**: Beautiful glass-effect cards throughout the site
+- **Smooth Animations**: Powered by Framer Motion for subtle, professional animations
+- **Data Visualizations**: Interactive charts using Recharts to showcase project impact
+- **Fully Responsive**: Optimized for all device sizes
+- **SEO Optimized**: Built with Next.js best practices for maximum visibility
+- **Performance Optimized**: Lighthouse-ready with optimized loading and rendering
+
+## 🎨 Design Highlights
+
+- **Hero Section**: Eye-catching hero with animated background and profile display
+- **About Section**: Professional overview with key highlights
+- **Featured Projects**: Detailed case studies with business problems, approaches, and measurable impact
+- **Skills Section**: Categorized expertise display (ML & Analytics, Data Tools, Supply Chain)
+- **Impact Dashboard**: Animated metric counters showcasing achievements
+- **Research Section**: Continuous learning and skill development areas
+- **Contact Section**: Clean, accessible contact information
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 15 (latest stable)
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Charts**: Recharts
+- **Icons**: Lucide React
+- **Language**: TypeScript
+- **Font**: Inter & JetBrains Mono
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+ 
+- npm or yarn
+
+### Installation
+
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Build for Production
 
-## Learn More
+```bash
+npm run build
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 📝 Customization
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Update Contact Information
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit the contact details in `components/sections/Contact.tsx`
 
-## Deploy on Vercel
+### Update Profile Image
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Replace the placeholder in `components/sections/Hero.tsx` with your actual profile image.
+Add your profile image to the `public` folder.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Modify Project Data
+
+Update project information in `components/sections/Projects.tsx`
+
+## 🌐 Deployment
+
+### Deploy to Vercel (Recommended)
+
+1. Push your code to GitHub
+2. Import your repository on [Vercel](https://vercel.com)
+3. Vercel will automatically detect Next.js and deploy
+
+## 📊 Key Sections
+
+- **Hero**: Animated introduction with profile display
+- **About**: Professional background and expertise
+- **Projects**: 4 detailed case studies with data visualizations
+- **Skills**: Organized into 3 categories (ML, Tools, Domain)
+- **Impact Dashboard**: 6 key metrics with animated counters
+- **Research**: Current learning and development areas
+- **Contact**: Multiple contact methods
+
+---
+
+Built with ❤️ using Next.js, Tailwind CSS, and Framer Motion
+
